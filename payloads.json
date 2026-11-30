@@ -1,0 +1,428 @@
+[{
+  "businessObjectId": "10900",
+  "precedingDocument": {
+    "externalSystemReference": {
+      "externalSystemId": "22_Custom Channel",
+      "externalId": "D2C-CH-0006",
+      "externalNumber": "D2C-CH-0006"
+    }
+  },
+  "market": {
+    "marketId": "US01_08_AMZ_US_1P"
+  },
+  "channel": {
+    "id": "Custom Channel"
+  },
+  "description": 100739,
+  "customFields": {
+    "InitialMkplStatus": "NEW",
+    "sellerPartyId": "2213456",
+    "shipFromPartyId": "1234567",
+    "ChannelOrderSupport": "SPLIT_ORDER_LINES",
+    "ShippingCode": "",
+    "PickupPointId": "1050",
+    "PickupPointName": "DLF_IBM",
+    "MarketBP": "5515625",
+    "FulfillmentModel": "1P",
+    "channelOrderDate": "2026-08-15T16:02:32.935+00:00"
+  },
+  "customer": {
+    "cuid": "3253118",
+    "guest": false,
+    "externalSystemReference": {
+      "externalSystemId": "C7ERTS4105",
+      "externalId": "3253118"
+    },
+    "addresses": [
+      {
+        "addressType": "BILL_TO",
+        "houseNumber": "333 ",
+        "street": "luxemburgerstrasse",
+        "building": "",
+        "roomNumber": "",
+        "floorNumber": "",
+        "postalCode": "1230",
+        "city": "Ohio",
+        "country": "US",
+        "district": "",
+        "state": "Ohio",
+        "additionalAddressInfo": "Street1  ",
+        "phone": "3039027877",
+        "email": "Jacob.Tester@nestle.com",
+        "correspondenceLanguage": "s",
+        "person": {
+          "firstName": "Jacob",
+          "lastName": "Tester"
+        }
+      },
+      {
+        "addressType": "SHIP_TO",
+        "houseNumber": "333 ",
+        "street": "luxemburgerstrasse",
+        "building": "",
+        "roomNumber": "",
+        "floorNumber": "",
+        "postalCode": "1230",
+        "city": "Ohio",
+        "country": "US",
+        "district": "",
+        "state": "Ohio",
+        "additionalAddressInfo": "Line1  ",
+        "phone": "3039027877",
+        "email": "Jacob.Tester@nestle.com",
+        "PickupPointId": "1050",
+        "correspondenceLanguage": "s",
+        "person": {
+          "firstName": "Jacob",
+          "lastName": "Tester"
+        }
+      }
+    ],
+    "customerType": "PERSON"
+  },
+  "fees": [
+    
+  ],
+  "discount": {
+    "totalAmount": 0.00,
+    "lines": [
+      {
+        "amount": 0,
+        "rate": "",
+        "externalPromotionType": "",
+        "promotionId": "",
+        "promotionDescription": ""
+      }
+    ]
+  },
+  "orderItems": [
+    {
+      "lineNumber": 10,
+      "referenceId": 102816,
+      "itemType": "PHYSICAL",
+      "product": {
+        "externalSystemReference": {
+          "externalSystemId": "G6XSVR3172",
+          "externalId": "12276682"
+        },
+        "name": "-"
+      },
+      "customFields": {
+        "IsFulfillmentByMarketplace": false,
+        "Plant": "5636",
+        "ExactShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "LatestShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "ExpectedShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "ExactDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "LatestDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "ExpectedDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "InitialMarketplaceStatus": "NEW",
+        "CurrencyCode": "USD",
+        "UnitPrice": "0",
+        "RequestedShippingMethod": "UPS_GR_RES",
+        "ShippingServiceLevel": "Standard",
+        "Carrier": "UPS"
+      },
+      "quantity": {
+        "value": 4,
+        "unit": "EA"
+      },
+      "price": {
+        "aspectsData": {
+          "physicalItemPrice": {
+            "priceTotals": [
+              {
+                "category": "ONE_TIME",
+                "originalAmount": "0",
+                "effectiveAmount": "0",
+                "finalAmount": "0",
+                "tax": {
+                  "totalAmount": 6.94,
+                  "lines": [
+                    {
+                      "code": "-",
+                      "name": "-",
+                      "rate": "0",
+                      "amount": "0"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+        {
+      "lineNumber": 20,
+      "referenceId": 102817,
+      "itemType": "PHYSICAL",
+      "product": {
+        "externalSystemReference": {
+          "externalSystemId": "G6XSVR3172",
+          "externalId": "12276682"
+        },
+        "name": "-"
+      },
+      "customFields": {
+        "IsFulfillmentByMarketplace": false,
+        "Plant": "5636",
+        "ExactShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "LatestShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "ExpectedShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "ExactDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "LatestDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "ExpectedDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "InitialMarketplaceStatus": "NEW",
+        "CurrencyCode": "USD",
+        "UnitPrice": "0",
+        "RequestedShippingMethod": "UPS_GR_RES",
+        "ShippingServiceLevel": "Standard",
+        "Carrier": "UPS"
+      },
+      "quantity": {
+        "value": 4,
+        "unit": "EA"
+      },
+      "price": {
+        "aspectsData": {
+          "physicalItemPrice": {
+            "priceTotals": [
+              {
+                "category": "ONE_TIME",
+                "originalAmount": "0",
+                "effectiveAmount": "0",
+                "finalAmount": "0",
+                "tax": {
+                  "totalAmount": 6.94,
+                  "lines": [
+                    {
+                      "code": "-",
+                      "name": "-",
+                      "rate": "0",
+                      "amount": "0"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+},
+{
+  "businessObjectId": "10901",
+  "precedingDocument": {
+    "externalSystemReference": {
+      "externalSystemId": "22_Custom Channel",
+      "externalId": "D2C-CH-0006",
+      "externalNumber": "D2C-CH-0006"
+    }
+  },
+  "market": {
+    "marketId": "US01_08_AMZ_US_1P"
+  },
+  "channel": {
+    "id": "Custom Channel"
+  },
+  "description": 100739,
+  "customFields": {
+    "InitialMkplStatus": "NEW",
+    "sellerPartyId": "2213456",
+    "shipFromPartyId": "1234567",
+    "ChannelOrderSupport": "SPLIT_ORDER_LINES",
+    "ShippingCode": "",
+    "PickupPointId": "1050",
+    "PickupPointName": "DLF_IBM",
+    "MarketBP": "5515625",
+    "FulfillmentModel": "1P",
+    "channelOrderDate": "2026-08-15T16:02:32.935+00:00"
+  },
+  "customer": {
+    "cuid": "3253118",
+    "guest": false,
+    "externalSystemReference": {
+      "externalSystemId": "C7ERTS4105",
+      "externalId": "3253118"
+    },
+    "addresses": [
+      {
+        "addressType": "BILL_TO",
+        "houseNumber": "333 ",
+        "street": "luxemburgerstrasse",
+        "building": "",
+        "roomNumber": "",
+        "floorNumber": "",
+        "postalCode": "1230",
+        "city": "Ohio",
+        "country": "US",
+        "district": "",
+        "state": "Ohio",
+        "additionalAddressInfo": "Street1  ",
+        "phone": "3039027877",
+        "email": "Jacob.Tester@nestle.com",
+        "correspondenceLanguage": "s",
+        "person": {
+          "firstName": "Jacob",
+          "lastName": "Tester"
+        }
+      },
+      {
+        "addressType": "SHIP_TO",
+        "houseNumber": "333 ",
+        "street": "luxemburgerstrasse",
+        "building": "",
+        "roomNumber": "",
+        "floorNumber": "",
+        "postalCode": "1230",
+        "city": "Ohio",
+        "country": "US",
+        "district": "",
+        "state": "Ohio",
+        "additionalAddressInfo": "Line1  ",
+        "phone": "3039027877",
+        "email": "Jacob.Tester@nestle.com",
+        "PickupPointId": "1050",
+        "correspondenceLanguage": "s",
+        "person": {
+          "firstName": "Jacob",
+          "lastName": "Tester"
+        }
+      }
+    ],
+    "customerType": "PERSON"
+  },
+  "fees": [
+    
+  ],
+  "discount": {
+    "totalAmount": 0.00,
+    "lines": [
+      {
+        "amount": 0,
+        "rate": "",
+        "externalPromotionType": "",
+        "promotionId": "",
+        "promotionDescription": ""
+      }
+    ]
+  },
+  "orderItems": [
+    {
+      "lineNumber": 10,
+      "referenceId": 102816,
+      "itemType": "PHYSICAL",
+      "product": {
+        "externalSystemReference": {
+          "externalSystemId": "G6XSVR3172",
+          "externalId": "12276682"
+        },
+        "name": "-"
+      },
+      "customFields": {
+        "IsFulfillmentByMarketplace": false,
+        "Plant": "5636",
+        "ExactShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "LatestShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "ExpectedShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "ExactDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "LatestDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "ExpectedDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "InitialMarketplaceStatus": "NEW",
+        "CurrencyCode": "USD",
+        "UnitPrice": "0",
+        "RequestedShippingMethod": "UPS_GR_RES",
+        "ShippingServiceLevel": "Standard",
+        "Carrier": "UPS"
+      },
+      "quantity": {
+        "value": 4,
+        "unit": "EA"
+      },
+      "price": {
+        "aspectsData": {
+          "physicalItemPrice": {
+            "priceTotals": [
+              {
+                "category": "ONE_TIME",
+                "originalAmount": "0",
+                "effectiveAmount": "0",
+                "finalAmount": "0",
+                "tax": {
+                  "totalAmount": 6.94,
+                  "lines": [
+                    {
+                      "code": "-",
+                      "name": "-",
+                      "rate": "0",
+                      "amount": "0"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+        {
+      "lineNumber": 20,
+      "referenceId": 102817,
+      "itemType": "PHYSICAL",
+      "product": {
+        "externalSystemReference": {
+          "externalSystemId": "G6XSVR3172",
+          "externalId": "12276682"
+        },
+        "name": "-"
+      },
+      "customFields": {
+        "IsFulfillmentByMarketplace": false,
+        "Plant": "5636",
+        "ExactShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "LatestShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "ExpectedShipmentDate": "2026-08-15T08:40:13.032+00:00",
+        "ExactDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "LatestDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "ExpectedDeliveryDate": "2026-08-15T08:40:13.032+00:00",
+        "InitialMarketplaceStatus": "NEW",
+        "CurrencyCode": "USD",
+        "UnitPrice": "0",
+        "RequestedShippingMethod": "UPS_GR_RES",
+        "ShippingServiceLevel": "Standard",
+        "Carrier": "UPS"
+      },
+      "quantity": {
+        "value": 4,
+        "unit": "EA"
+      },
+      "price": {
+        "aspectsData": {
+          "physicalItemPrice": {
+            "priceTotals": [
+              {
+                "category": "ONE_TIME",
+                "originalAmount": "0",
+                "effectiveAmount": "0",
+                "finalAmount": "0",
+                "tax": {
+                  "totalAmount": 6.94,
+                  "lines": [
+                    {
+                      "code": "-",
+                      "name": "-",
+                      "rate": "0",
+                      "amount": "0"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}]
